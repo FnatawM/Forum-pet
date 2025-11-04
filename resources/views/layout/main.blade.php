@@ -72,9 +72,10 @@
                 <a class="btn btn-outline-primary" href="{{ route('contacts.index') }}">Контакты</a>
             </div>
 
-            @yield('content')
+
         </div>
     </main>
+    @yield('content')
 </div>
 </body>
 </html>

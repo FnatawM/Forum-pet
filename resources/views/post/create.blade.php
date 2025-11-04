@@ -1,6 +1,6 @@
 @extends('layout.main')
 @section('content')
-    <div>
+    <div class="ms-5">
         <form action="{{route("posts.store")}}" method="post">
             @csrf
             <div class="mb-3 mt-3" >

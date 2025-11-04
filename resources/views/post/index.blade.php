@@ -1,6 +1,6 @@
 @extends('layout.main')
 @section('content')
-    <div>
+    <div class="ms-5">
         <div>
             <button type="submit" class="btn btn-success mt-3 mb-3"><a href="{{route('posts.create')}}">Создать пост</a></button>
         </div>

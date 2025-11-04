@@ -5,7 +5,7 @@
         <div>{{$post->content}}</div>
     </div>
     <div>
-        <a href="{{route('posts.edit', $post->id)}}">Редактировать</a>
+        <a class="btn btn-success" href="{{route('posts.edit', $post->id)}}">Редактировать</a>
     </div>
     <div>
         <form action="{{route('posts.delete', $post->id)}}" method="post">
@@ -15,6 +15,6 @@
         </form>
     </div>
     <div>
-        <a href="{{route('posts.index')}}">Назад</a>
+        <a class="btn btn-dark" href="{{route('posts.index')}}">Назад</a>
     </div>
 @endsection
